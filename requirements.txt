@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+neo4j
+polars
+typer
+rich
+streamlit
+httpx
+pytest
+pytest-asyncio
+pytest-cov
+testcontainers
+mypy
+ruff
