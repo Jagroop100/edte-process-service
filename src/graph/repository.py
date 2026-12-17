@@ -128,7 +128,7 @@ class GraphRepository:
                 )
 
     def get_trace(self, trace_id):
-
+    
         query = """
         MATCH (p:ProcessStep {trace_id: $trace_id})
         RETURN p.urn AS urn,
