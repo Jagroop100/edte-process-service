@@ -1,3 +1,4 @@
+
 from functools import lru_cache
 from pathlib import Path
 
@@ -14,9 +15,9 @@ class Settings(BaseSettings):
     app_name: str = "EDTE Process Trace Engine"
     app_version: str = "1.0.0"
 
-    neo4j_uri: str = "bolt://localhost:7000"
+    neo4j_uri: str
     neo4j_user: str = "neo4j"
-    neo4j_password: str = "edtepassword"
+    neo4j_password: str
     neo4j_database: str = "neo4j"
 
     init_schema_on_startup: bool = True
